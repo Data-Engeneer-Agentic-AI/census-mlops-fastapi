@@ -81,3 +81,10 @@ To use your new S3 bucket from the AWS CLI you will need to create an IAM user w
 * Set up DVC on Heroku using the instructions contained in the starter directory.
 * Set up access to AWS on Heroku, if using the CLI: `heroku config:set AWS_ACCESS_KEY_ID=xxx AWS_SECRET_ACCESS_KEY=yyy`
 * Write a script that uses the requests module to do one POST on your live API.
+
+## Project Links
+
+- Repository platform: GitHub
+- Repository URL: https://github.com/Data-Engeneer-Agentic-AI/census-mlops-fastapi
+- Live API: https://census-mlops-fastapi.onrender.com
+- API documentation: https://census-mlops-fastapi.onrender.com/docs
